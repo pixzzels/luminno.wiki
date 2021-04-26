@@ -1,5 +1,5 @@
 # Database Schema
-<img src="https://ibb.co/4VmJpmN">
+<img src="https://i.ibb.co/BCzwBzs/Screen-Shot-2021-04-26-at-2-21-36-PM.png">
 
 ## `Tags`
 | column name | data type | details               |

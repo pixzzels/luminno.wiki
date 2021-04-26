@@ -5,7 +5,7 @@
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
-| name        | string    | not null              |
+| name        | string    | not null, unique      |
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
 
@@ -13,7 +13,7 @@
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
-| name        | string    | not null              |
+| name        | string    | not null, unique      |
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
 
@@ -21,12 +21,12 @@
 | column name     | data type | details               |
 |-----------------|-----------|-----------------------|
 | id              | integer   | not null, primary key |
-| admin           | boolean   | not null              |
+| admin           | boolean   | not null, unique      |
 | username        | string    | not null              |
-| email           | string    | not null              |
+| email           | string    | not null, unique      |
+| hashed_password | string    | not null              |
 | profile_img     | string    |                       |
 | funds           | float     | not null              |
-| hashed_password | string    | not null              |
 | created_at      | datetime  | not null              |
 | updated_at      | datetime  | not null              |
 
@@ -54,7 +54,6 @@
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
-| title       | string    | not null              |
 | description | string    | not null              |
 | score       | integer   | not null              |
 | users_id    | integer   | not null              |

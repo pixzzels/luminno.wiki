@@ -4,7 +4,7 @@ Luminno, the _next_ step to make your business complete. Inspired off of Etsy.
 ## 1. New account creation, log in, log out, and guest/demo login
 * Users can sign up, log in, and log out.
 * Users can use a demo log in to try the site.
-* Users can't use certain features without logging in (like marking a game's play status and giving reviews/ratings).
+* Users can't use certain features without logging in (like marking giving reviews, adding to favorites).
 * Logged in users are directed to the home page.
 * Logged out users are directed to the log in page.
 
